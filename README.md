@@ -1,3 +1,5 @@
+**Engineering portfolio:** [Architecture, implementation and project status](docs/PORTFOLIO.md)
+
 Live Score Poller — Worker Queue Model
 
 Overview
