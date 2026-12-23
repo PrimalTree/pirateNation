@@ -1,9 +1,4 @@
 {
   "version": 2,
-  "crons": [
-    {
-      "path": "/api/cron/live",
-      "schedule": "0 9 * * *"
-    }
-  ]
+  "git": { "deploymentEnabled": false }
 }
